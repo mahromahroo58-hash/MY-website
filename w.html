@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify Study Consultancy</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #fff;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 25px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 10;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 12px;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            opacity: 0.8;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(120deg, #b08d35, #c6a13f);
+            padding: 140px 8% 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: #fff;
+        }
+
+        .hero-content {
+            max-width: 55%;
+        }
+
+        .hero-content h1 {
+            font-size: 64px;
+            line-height: 1.1;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .hero-content p {
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 520px;
+            opacity: 0.95;
+        }
+
+        .hero-image {
+            max-width: 40%;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 992px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                max-width: 100%;
+                margin-bottom: 40px;
+            }
+
+            .hero-content h1 {
+                font-size: 44px;
+            }
+
+            .hero-image {
+                max-width: 70%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-content h1 {
+                font-size: 34px;
+            }
+        }
+        /* ===== ARTICLES SECTION ===== */
+.articles {
+    padding: 80px 8%;
+    background: #f8f8f8;
+}
+
+.articles h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #222;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.article-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.article-card:hover {
+    transform: translateY(-8px);
+}
+
+.article-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.article-content {
+    padding: 20px;
+}
+
+.article-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.article-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+   .article-link {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            Learnify
+            <span>STUDY CONSULTANCY</span>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">COLLEGES</a></li>
+                <li><a href="#">ABOUT US</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="#">CONTACT US</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1>Unveiling the Next<br>Era of Education.</h1>
+            <p>
+                The future of education is brimming with potential.
+                We will examine the trends and developments that are
+                creating more accessible, engaging, and effective
+                learning pathways for all.
+            </p>
+        </div>
+
+        <div class="hero-image">
+            <!-- Replace with your own image -->
+            <img src="x.jpg" alt="Student">
+        </div>
+    </section>
+<section class="articles">
+    <h2>Latest Education Articles</h2>
+
+    <div class="article-grid">
+
+
+    <!-- ARTICLE 1 -->
+    <a href="article1.html" target="_blank" class="article-link">
+      <div class="article-card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+        <div class="article-content">
+          <h3>Future of Online Learning</h3>
+          <p>How digital education is changing the world.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- ARTICLE 2 -->
+    <a href="article2.html" target="_blank" class="article-link">
+      <div class="article-card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+        <div class="article-content">
+          <h3>Choosing the Right College</h3>
+          <p>Tips to select the best college for your career.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- ARTICLE 3 -->
+    <a href="article3.html" target="_blank" class="article-link">
+      <div class="article-card">
+        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0">
+        <div class="article-content">
+          <h3>Study Abroad Guide</h3>
+          <p>Everything you need to know about studying abroad.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- ARTICLE 4 -->
+    <a href="article4.html" target="_blank" class="article-link">
+      <div class="article-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+        <div class="article-content">
+          <h3>Scholarship Opportunities</h3>
+          <p>Find financial support for your education.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- ARTICLE 5 -->
+    <a href="article5.html" target="_blank" class="article-link">
+      <div class="article-card">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+        <div class="article-content">
+          <h3>Career Counseling</h3>
+          <p>Why guidance is important for students.</p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Article 6 -->
+    <a href="article6.html" target="_blank" class="article-link">
+        <div class="article-card">
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df" alt="">
+            <div class="article-content">
+                <h3>Digital Skills for Students</h3>
+                <p>Technology skills are essential for success in modern education.</p>
+            </div>
+        </div>
+      </a>
+    <!-- Article 7 -->
+    <a href="article7.html" target="_blank" class="article-link">
+        <div class="article-card">
+            <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6" alt="">
+            <div class="article-content">
+                <h3>Effective Study Techniques</h3>
+                <p>Smart study strategies can improve focus and academic performance.</p>
+            </div>
+        </div>
+        </a>
+    <!-- Article 8 -->
+    <a href="article8.html" target="_blank" class="article-link">
+        <div class="article-card">
+            <img src="https://images.unsplash.com/photo-1507537297725-24a1c029d3ca" alt="">
+            <div class="article-content">
+                <h3>Education Trends 2026</h3>
+                <p>New trends are reshaping education systems worldwide.</p>
+            </div>
+        </div>
+         </a>
+        <!-- Article 9 -->
+        <a href="article9.html" target="_blank" class="article-link">
+        <div class="article-card">
+            <img src="https://images.unsplash.com/photo-1517520287167-4bbf64a00d66" alt="">
+            <div class="article-content">
+                <h3>Student Life Balance</h3>
+                <p>Balancing academics and personal life is key to success.</p>
+            </div>
+        </div>
+        </a>
+        <!-- Article 10 -->
+        <a href="article10.html" target="_blank" class="article-link">
+        <div class="article-card">
+            <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" alt="">
+            <div class="article-content">
+                <h3>Why Career Planning Matters</h3>
+                <p>Early planning helps students achieve long-term career goals.</p>
+            </div>
+        </div>
+
+    </div>
+    </a>
+</section>
+<!-- ARTICLES SECTION END -->
+
+</body>
+</html>
